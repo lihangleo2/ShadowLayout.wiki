@@ -1,3 +1,9 @@
+> 2.1.5 (2019-12-23)
+* 修复未渲染时，设置阴影颜色值bug
+* 增加点击状态时，切换阴影背景颜色状态hl_shadowBackColorClicked
+
+
+
 > 2.1.4 (2019-11-06)
 * 优化阴影bitmap大小
 * 采用Bitmap.Config.ARGB_4444，减小内存
