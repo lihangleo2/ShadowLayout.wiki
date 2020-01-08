@@ -1,3 +1,9 @@
+> 2.1.6 (2020-1-8)
+* 增加动态设置shape,selector功能。项目里再也不用画shape里
+* 增加了是否需要应用属性hl_isShowShadow。如果只需要shape和selector功能，也可以省略掉阴影
+
+
+
 > 2.1.5 (2019-12-23)
 * 修复未渲染时，设置阴影颜色值bug
 * 增加点击状态时，切换阴影背景颜色状态hl_shadowBackColorClicked
