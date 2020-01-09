@@ -1,6 +1,6 @@
 > 2.1.6 (2020-1-8)
 * 增加动态设置shape,selector功能。项目里再也不用画shape里
-* 增加了是否需要应用属性hl_isShowShadow。如果只需要shape和selector功能，也可以省略掉阴影
+* 增加了是否需要阴影属性hl_isShowShadow。如果只需要shape和selector功能，也可以省略掉阴影
 
 
 
