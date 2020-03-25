@@ -1,3 +1,12 @@
+> 2.1.8 (2020-03-25)
+* 增加新属性:单独控制某圆角的圆角大小
+* app:hl_cornerRadius_leftTop="0dp" 左上角圆角
+* app:hl_cornerRadius_leftBottom="0dp" 左下角圆角
+* app:hl_cornerRadius_rigthTop="0dp" 右上角圆角
+* app:hl_cornerRadius_rightBottom="0dp" 右下角圆角
+
+
+
 > 2.1.7 (2020-03-06)
 * 增加新属性：控件区域是否对称，默认是对称。不对称的话，那么控件区域随着阴影区域走：app:hl_isSym="false"。
 
