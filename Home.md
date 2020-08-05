@@ -1,3 +1,12 @@
+> 3.0.1 (2020-08-05)
+* 完善shape功能，解放你的drawable文件。包括有：图片selector、shape selector、stroke selector
+* ShadowLayout提供了背景圆角方案
+* 修改了部分单词拼写错误，及大量属性命名。更规范
+* 其中也加上了设置Clickable ="false"的样式。
+* 修改了目前已知bug，及修改和完善了不规则圆角的阴影方案
+
+
+
 > 2.1.8 (2020-03-25)
 * 增加新属性:单独控制某圆角的圆角大小
 * app:hl_cornerRadius_leftTop="0dp" 左上角圆角
