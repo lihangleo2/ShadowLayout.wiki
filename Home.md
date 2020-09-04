@@ -1,4 +1,4 @@
-> 3.0.1 (2020-09-04)
+> 3.0.3 (2020-09-04)
 * 修改了select时，内部设置点击，占据焦点的问题
 * 解决了在recyclerView中，adapter.notifyItemChange时，setSelect(true)第一次失效的问题
 * 解决clickable无效问题
