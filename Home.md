@@ -3,57 +3,57 @@
 * 解决了在recyclerView中，adapter.notifyItemChange时，setSelect(true)第一次失效的问题
 * 解决clickable无效问题
 * 增加了代码设置阴影是否可见
-
-
-
+<br>
+<br>
+<br>
 > 3.0.1 (2020-08-05)
 * 完善shape功能，解放你的drawable文件。包括有：图片selector、shape selector、stroke selector
 * ShadowLayout提供了背景圆角方案
 * 修改了部分单词拼写错误，及大量属性命名。更规范
 * 其中也加上了设置Clickable ="false"的样式。
 * 修改了目前已知bug，及修改和完善了不规则圆角的阴影方案
-
-
-
+<br>
+<br>
+<br>
 > 2.1.8 (2020-03-25)
 * 增加新属性:单独控制某圆角的圆角大小
 * app:hl_cornerRadius_leftTop="0dp" 左上角圆角
 * app:hl_cornerRadius_leftBottom="0dp" 左下角圆角
 * app:hl_cornerRadius_rigthTop="0dp" 右上角圆角
 * app:hl_cornerRadius_rightBottom="0dp" 右下角圆角
-
-
-
+<br>
+<br>
+<br>
 > 2.1.7 (2020-03-06)
 * 增加新属性：控件区域是否对称，默认是对称。不对称的话，那么控件区域随着阴影区域走：app:hl_isSym="false"。
-
-
-
+<br>
+<br>
+<br>
 > 2.1.6 (2020-01-08)
 * 增加动态设置shape,selector功能。项目里再也不用画shape里
 * 增加了是否需要阴影属性hl_isShowShadow。如果只需要shape和selector功能，也可以省略掉阴影
-
-
-
+<br>
+<br>
+<br>
 > 2.1.5 (2019-12-23)
 * 修复未渲染时，设置阴影颜色值bug
 * 增加点击状态时，切换阴影背景颜色状态hl_shadowBackColorClicked
-
-
-
+<br>
+<br>
+<br>
 > 2.1.4 (2019-11-06)
 * 优化阴影bitmap大小
 * 采用Bitmap.Config.ARGB_4444，减小内存
 * 设置颜色值后，如果不带透明度，会使用默认透明度2a
-
-
-
+<br>
+<br>
+<br>
 > 2.0.1 (2019-08-08)
 * 支持ShadowLayout背景填充颜色，圆角属性随阴影圆角改变
 * 支持动态修改ShadowLayout各种属性，及内部代码优化
-
-
-
+<br>
+<br>
+<br>
 > 1.0 (2019-07-07)
 * 阴影布局随意更改颜色值
 * 更改扩散区域
