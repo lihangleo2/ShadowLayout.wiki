@@ -1,3 +1,11 @@
+> 3.0.1 (2020-09-04)
+* 修改了select时，内部设置点击，占据焦点的问题
+* 解决了在recyclerView中，adapter.notifyItemChange时，setSelect(true)第一次失效的问题
+* 解决clickable无效问题
+* 增加了代码设置阴影是否可见
+
+
+
 > 3.0.1 (2020-08-05)
 * 完善shape功能，解放你的drawable文件。包括有：图片selector、shape selector、stroke selector
 * ShadowLayout提供了背景圆角方案
