@@ -1,3 +1,9 @@
+> 3.0.4 (2020-09-16)
+* 修复在xml设置app:clickable="false"时，代码设置为true时，点击事件失效。
+* 修改issues#57下的代码规范，非常感谢lydlovezjr同学[issues57](https://github.com/lihangleo2/ShadowLayout/issues/57)
+<br>
+<br>
+
 > 3.0.3 (2020-09-04)
 * 修改了select时，内部设置点击，占据焦点的问题
 * 解决了在recyclerView中，adapter.notifyItemChange时，setSelect(true)第一次失效的问题
