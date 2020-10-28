@@ -1,3 +1,11 @@
+> 3.1.1 (2020-10-28)
+再使用shape功能时，在按钮点击的时候，往往也会伴随textView的颜色值变化
+* app:hl_bindTextView="@+id/txt_rippled" 要绑定的textView的id
+* app:hl_text="点击前的文案"；app:hl_text_true="点击后的文案"
+* app:hl_textColor="#000"，点击前的文案颜色；app:hl_textColor_true="#fff"，点击后的文案颜色
+<br>
+<br>
+
 > 3.1.0 (2020-10-24)
 * shapeMode新增了ripple（点击水波纹样式），具体会在README中说明
 * ShadowLayout，新增了渐变色，这也是issues大量出现的需求，感谢大家的支持
