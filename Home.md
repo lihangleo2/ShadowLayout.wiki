@@ -1,3 +1,9 @@
+> 3.1.2 (2020-10-30)
+* 因软键盘的弹出和收起，触发addOnLayoutChangeListener引起的bug，解决
+<br>
+<br>
+
+
 > 3.1.1 (2020-10-28)
 * 再使用shape功能时，在按钮点击的时候，往往也会伴随textView的颜色值变化
 * app:hl_bindTextView="@+id/txt_rippled" 要绑定的textView的id
