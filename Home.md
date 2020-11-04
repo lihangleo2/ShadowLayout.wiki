@@ -1,17 +1,17 @@
 > 3.1.3 (2020-11-04)
 * 增加代码设置属性：
-1、setShadowHidden 设置阴影是否隐藏
-2、setShadowColor 设置阴影颜色值
-3、setShadowLimit 设置阴影扩散区域
-4、setOffsetX 设置阴影的X轴偏移量
-5、setOffsetY 设置阴影的Y轴偏移量
-6、setShadowHiddenTop 隐藏上边阴影（同理其他三遍）
-7、setCornerRadius 设置圆角
-8、setLayoutBackground 设置false时的背景颜色值
-9、setLayoutBackgroundTrue 设置true时的背景颜色值
-10、setStrokeColor 设置false时的边框颜色
-11、setStrokeColorTrue 设置true时的边框颜色
-12、setClickable 设置ShadowLayout不可点击
+* 1、setShadowHidden 设置阴影是否隐藏
+* 2、setShadowColor 设置阴影颜色值
+* 3、setShadowLimit 设置阴影扩散区域
+* 4、setOffsetX 设置阴影的X轴偏移量
+* 5、setOffsetY 设置阴影的Y轴偏移量
+* 6、setShadowHiddenTop 隐藏上边阴影（同理其他三遍）
+* 7、setCornerRadius 设置圆角
+* 8、setLayoutBackground 设置false时的背景颜色值
+* 9、setLayoutBackgroundTrue 设置true时的背景颜色值
+* 10、setStrokeColor 设置false时的边框颜色
+* 11、setStrokeColorTrue 设置true时的边框颜色
+* 12、setClickable 设置ShadowLayout不可点击
 <br>
 <br>
 
