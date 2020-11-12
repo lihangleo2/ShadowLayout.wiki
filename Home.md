@@ -1,3 +1,14 @@
+> 3.1.4 (2020-11-12)
+* 修复设置默认选中时，在第一次打开页面时，部分会失效bug
+* 在隐藏3边阴影或多边阴影时，控件边缘会与小部分空白
+
+|未修改前（请仔细看控件2边边缘，带有一小部分空白区域）|修改后|
+|:---:|:---:|
+|![](https://github.com/lihangleo2/ShadowLayout/blob/master/singleShadow_bug.png)|![](https://github.com/lihangleo2/ShadowLayout/blob/master/singleShadow_ok.png)
+<br>
+<br>
+
+
 > 3.1.3 (2020-11-04)
 * 增加代码设置属性：
 * 1、setShadowHidden 设置阴影是否隐藏
