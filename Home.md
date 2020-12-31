@@ -1,3 +1,11 @@
+> 3.1.7 (2020-12-31)
+* 根据[issues80](https://github.com/lihangleo2/ShadowLayout/issues/80)，解决因渐变色带来cliclable = "false"的bug。
+* 根据[issues81](https://github.com/lihangleo2/ShadowLayout/issues/81)，添加动态设置4个角。setSpecialCorner(int leftTop, int rightTop, int leftBottom, int rightBottom)；
+
+<br>
+<br>
+
+
 > 3.1.6 (2020-11-27)
 * select的bug修复，汗
 
