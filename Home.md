@@ -1,3 +1,10 @@
+> 3.1.8 (2020-01-04)
+* 根据[issues79](https://github.com/lihangleo2/ShadowLayout/issues/80)，解决修改阴影颜色透明度时，阴影过渡不平滑bug
+
+<br>
+<br>
+
+
 > 3.1.7 (2020-12-31)
 * 根据[issues80](https://github.com/lihangleo2/ShadowLayout/issues/80)，解决因渐变色带来cliclable = "false"的bug。
 * 根据[issues81](https://github.com/lihangleo2/ShadowLayout/issues/81)，添加动态设置4个角。setSpecialCorner(int leftTop, int rightTop, int leftBottom, int rightBottom)；
