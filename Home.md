@@ -1,4 +1,11 @@
-> 3.1.8 (2020-01-04)
+> 3.1.9 (2021-01-27)
+* 根据[issues86](https://github.com/lihangleo2/ShadowLayout/issues/86)修复bug.
+
+<br>
+<br>
+
+
+> 3.1.8 (2021-01-04)
 * 根据[issues79](https://github.com/lihangleo2/ShadowLayout/issues/80)，解决修改阴影颜色透明度时，阴影过渡不平滑bug
 
 <br>
