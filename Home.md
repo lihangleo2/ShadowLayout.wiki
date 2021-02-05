@@ -1,3 +1,9 @@
+> 3.2.0 (2021-02-05)
+* 根据[issues87](https://github.com/lihangleo2/ShadowLayout/issues/87),增加ShadowLayout根据自身区域，剪裁子view
+<br>
+<br>
+
+
 > 3.1.9 (2021-01-27)
 * 根据[issues86](https://github.com/lihangleo2/ShadowLayout/issues/86)修复bug.
 
