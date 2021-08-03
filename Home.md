@@ -1,3 +1,9 @@
+> 3.2.1 (2021-08-03)
+* 根据[issues104](https://github.com/lihangleo2/ShadowLayout/issues/104),单边阴影显示不全bug修复
+<br>
+<br>
+
+
 > 3.2.0 (2021-02-05)
 * 根据[issues87](https://github.com/lihangleo2/ShadowLayout/issues/87),增加ShadowLayout根据自身区域，剪裁子view
 <br>
