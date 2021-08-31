@@ -1,3 +1,10 @@
+> 3.2.2 (2021-08-31)
+* 修复issues [issues109](https://github.com/lihangleo2/ShadowLayout/issues/109)
+* 修复issues [issues111](https://github.com/lihangleo2/ShadowLayout/issues/111)
+<br>
+<br>
+
+
 > 3.2.1 (2021-08-03)
 * 根据[issues104](https://github.com/lihangleo2/ShadowLayout/issues/104),单边阴影显示不全bug修复
 <br>
