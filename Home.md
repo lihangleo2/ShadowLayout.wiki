@@ -67,7 +67,7 @@
 
 |未修改前（请仔细看控件2边边缘，带有一小部分空白区域）|修改后|
 |:---:|:---:|
-|![](https://github.com/lihangleo2/ShadowLayout/blob/master/singleShadow_bug.png)|![](https://github.com/lihangleo2/ShadowLayout/blob/master/singleShadow_ok.png)
+|![](https://github.com/lihangleo2/ShadowLayout/blob/master/showImages/singleShadow_bug.png)|![](https://github.com/lihangleo2/ShadowLayout/blob/master/showImages/singleShadow_ok.png)
 <br>
 <br>
 
