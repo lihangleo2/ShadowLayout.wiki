@@ -1,3 +1,10 @@
+> 3.2.4 (2021-11-05)
+* 修复目前已知bug
+* 根据现有issues，优化功能
+<br>
+<br>
+
+
 > 3.2.3 (2021-09-13)
 * 修复issues [issues112](https://github.com/lihangleo2/ShadowLayout/issues/112)
 * select模式下，不设置大小。不会显示。现已优化显示
