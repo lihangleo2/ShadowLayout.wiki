@@ -1,3 +1,14 @@
+> 3.3.1 (2022-10-31)
+* 核心改成了系统类GradientDrawable，更加完美解决shape,selector
+* 修复#issue133 边框限制
+* 修复#128 ripple和stroke不能共存
+* 修复#149 动态设置渐变
+* 修复#155 增加虚线边框
+* 升级gradle，解决jitpack打包发布问题
+<br>
+<br>
+
+
 > 3.2.4 (2021-11-05)
 * 修复目前已知bug
 * 根据现有issues，优化功能
