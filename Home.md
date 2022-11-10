@@ -1,3 +1,9 @@
+> 3.3.2 (2022-11-10)
+* 根据issue反馈，minSdk改为21
+<br>
+<br>
+
+
 > 3.3.1 (2022-10-31)
 * 核心改成了系统类GradientDrawable，更加完美解决shape,selector
 * 修复#issue133 边框限制
