@@ -1,3 +1,9 @@
+> 3.3.3 (2023-04-01)
+* 修复动态加载view，阴影不显示问题。[issues112](https://github.com/lihangleo2/ShadowLayout/issues/112)
+<br>
+<br>
+
+
 > 3.3.2 (2022-11-10)
 * 根据issue反馈，minSdk改为21
 <br>
