@@ -1,3 +1,9 @@
+> 3.4.0 (2024-01-18)
+* 适配androidX版本
+<br>
+<br>
+
+
 > 3.3.3 (2023-04-01)
 * 修复动态加载view，阴影不显示问题。[issues #173](https://github.com/lihangleo2/ShadowLayout/issues/173)
 <br>
