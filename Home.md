@@ -1,3 +1,8 @@
+> 3.4.1 (2025-01-07)
+* 加入了SmartLoadingView的使用。[点击查看SmartLoadingView的使用](https://github.com/lihangleo2/ShadowLayout/blob/master/showImages/SmartLoadingViewGuide.md)
+<br>
+<br>
+
 > 3.4.0 (2024-01-18)
 * 适配androidX版本
 <br>
