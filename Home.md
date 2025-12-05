@@ -1,3 +1,9 @@
+> 3.4.2 (2025-12-05)
+* 加入了ScrollView指示器的使用。ScrollViewIndicator、HorizontalScrollViewIndicator
+* 加入SwitchButton的试用
+<br>
+<br>
+
 > 3.4.1 (2025-01-07)
 * 加入了SmartLoadingView的使用。[点击查看SmartLoadingView的使用](https://github.com/lihangleo2/ShadowLayout/blob/master/showImages/SmartLoadingViewGuide.md)
 <br>
