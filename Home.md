@@ -1,4 +1,4 @@
-> 3.4.3 (2025-12-05)
+> 3.4.5 (2025-12-08)
 * 加入了ScrollView指示器的使用。ScrollViewIndicator、HorizontalScrollViewIndicator
 * 加入SwitchButton的试用
 * ScrollViewIndicator背景添加圆角属性
